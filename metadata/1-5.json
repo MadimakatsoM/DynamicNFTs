@@ -1,0 +1,11 @@
+{
+  "name": "Dynamic NFT #1 - Level 5",
+  "description": "Upgradeable NFT with deterministic evolution",
+  "image": "ipfs://QmUCmue3rHnC3xTNL74uaxmJ1FgXoGi79i6g1ebGcb77RP/1-5.png",
+  "attributes": [
+    {
+      "trait_type": "Level",
+      "value": 5
+    }
+  ]
+}
